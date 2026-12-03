@@ -8,11 +8,12 @@
  *   Reply-To: sender (author can reply directly)
  * then stamp sent_at. Idempotent: rows already stamped are skipped.
  *
- * Feedback for finalist reviews (data/2026-finalists.json) is skipped —
- * finalists are handled separately.
+ * Feedback for finalist reviews (data/2026-finalists.json) is skipped by
+ * default, so it isn't sent before the finalists are announced. Once they are,
+ * pass --include-finalists to send it.
  *
  * Usage:
- *   pnpm exec tsx scripts/send-feedback.ts [--dry-run] [--csv <path>] [--finalists <path>]
+ *   pnpm exec tsx scripts/send-feedback.ts [--dry-run] [--csv <path>] [--finalists <path>] [--include-finalists]
  *   pnpm exec tsx scripts/send-feedback.ts --test-to <toEmail> <bccEmail>
  *
  * --test-to sends ONE sample email (fabricated content) to verify the
@@ -59,8 +60,8 @@ function loadAuthorOverrides(path: string): Map<string, { email: string; name: s
 }
 
 /**
- * Load the set of finalist review slugs. Feedback for these reviews is NOT
- * emailed (finalists are handled separately). The file is { slugs: string[] }.
+ * Load the set of finalist review slugs. Feedback for these reviews is not
+ * emailed unless --include-finalists is passed. The file is { slugs: string[] }.
  */
 function loadFinalistSlugs(path: string): Set<string> {
   const parsed = JSON.parse(fs.readFileSync(path, 'utf8'));
@@ -114,6 +115,7 @@ async function main() {
   const csvPath = csvIdx >= 0 ? args[csvIdx + 1] : DEFAULT_CSV;
   const finalistsIdx = args.indexOf('--finalists');
   const finalistsPath = finalistsIdx >= 0 ? args[finalistsIdx + 1] : DEFAULT_FINALISTS;
+  const includeFinalists = args.includes('--include-finalists');
   const overridesIdx = args.indexOf('--overrides');
   const overridesPath = overridesIdx >= 0 ? args[overridesIdx + 1] : DEFAULT_OVERRIDES;
   // --preview <path>: render every would-send email to an HTML file and send
@@ -147,7 +149,7 @@ async function main() {
     return;
   }
 
-  const finalistSlugs = loadFinalistSlugs(finalistsPath);
+  const finalistSlugs = includeFinalists ? new Set<string>() : loadFinalistSlugs(finalistsPath);
   const overrides = loadAuthorOverrides(overridesPath);
 
   const csvRows = parseCsv(csvPath);
@@ -171,7 +173,11 @@ async function main() {
         `(check ${finalistsPath}): ${staleFinalists.join(', ')}`
     );
   }
-  console.log(`Excluding ${finalistSlugs.size} finalist review(s) from feedback.`);
+  console.log(
+    includeFinalists
+      ? 'Including finalist reviews (--include-finalists).'
+      : `Excluding ${finalistSlugs.size} finalist review(s) from feedback.`
+  );
 
   const rows = await db
     .select({
