@@ -1,7 +1,7 @@
 ---
 title: The Mind of a Bee
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Peter Curry"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

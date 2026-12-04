@@ -1,7 +1,7 @@
 ---
 title: 'Determined: A Science of Life Without Free Will by Robert M. Sapolsky'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Slippin Fall"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

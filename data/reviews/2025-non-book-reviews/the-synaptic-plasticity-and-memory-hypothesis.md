@@ -1,7 +1,7 @@
 ---
 title: The Synaptic Plasticity And Memory Hypothesis
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "John V."
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

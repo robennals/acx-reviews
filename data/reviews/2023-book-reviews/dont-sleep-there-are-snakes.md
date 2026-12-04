@@ -1,7 +1,7 @@
 ---
 title: Don't Sleep, There Are Snakes
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Julian"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

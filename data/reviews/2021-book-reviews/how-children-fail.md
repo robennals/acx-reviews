@@ -1,7 +1,7 @@
 ---
 title: How Children Fail
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "HonoreDB"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

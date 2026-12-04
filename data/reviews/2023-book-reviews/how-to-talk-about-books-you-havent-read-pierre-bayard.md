@@ -1,7 +1,7 @@
 ---
 title: How to Talk About Books You Haven’t Read - Pierre Bayard
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Cam Peters"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: That Hideous Strength
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "FLWAB"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

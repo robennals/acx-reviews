@@ -1,7 +1,7 @@
 ---
 title: The Watergate Affair
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Jake Scheiber"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

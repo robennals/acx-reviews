@@ -1,7 +1,7 @@
 ---
 title: Lee Kuan Yew’s Memoirs
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Shaked Koplewitz"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

@@ -1,7 +1,7 @@
 ---
 title: Project Xanadu
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Ari Shtein"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

@@ -1,7 +1,7 @@
 ---
 title: Zuozhuan
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "T."
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: The Righteous Mind
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Ben Wōden"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

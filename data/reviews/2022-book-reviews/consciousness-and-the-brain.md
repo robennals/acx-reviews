@@ -1,7 +1,7 @@
 ---
 title: Consciousness And The Brain
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Demost"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

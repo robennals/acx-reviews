@@ -1,7 +1,7 @@
 ---
 title: Autumn in the Heavenly Kingdom by Stephen Platt
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "NM"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

@@ -1,7 +1,7 @@
 ---
 title: The Epic of Gilgamesh
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "John Wendover"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

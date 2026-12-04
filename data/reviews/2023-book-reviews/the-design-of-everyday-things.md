@@ -1,7 +1,7 @@
 ---
 title: The Design of Everyday Things
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "NineDimensions"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: The Complete Rhyming Dictionary And Poet's Craft Book
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "David"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

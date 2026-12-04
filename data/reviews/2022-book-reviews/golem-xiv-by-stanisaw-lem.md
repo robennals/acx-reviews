@@ -1,7 +1,7 @@
 ---
 title: Golem XIV by Stanisław Lem
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Mechanical Mantis"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

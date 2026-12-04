@@ -1,7 +1,7 @@
 ---
 title: 'Breakdown in Pakistan: How Aid Is Eroding Institutions for Collective Action'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Joel Hafvenstein"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

@@ -1,7 +1,7 @@
 ---
 title: Don Juan
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Amedeo Rothson"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

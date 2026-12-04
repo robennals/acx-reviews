@@ -1,7 +1,7 @@
 ---
 title: Lying For Money
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Kuiper"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

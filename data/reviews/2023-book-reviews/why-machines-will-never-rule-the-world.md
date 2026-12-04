@@ -1,7 +1,7 @@
 ---
 title: Why Machines Will Never Rule the World
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Thomas Jefferson Snodgrass"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

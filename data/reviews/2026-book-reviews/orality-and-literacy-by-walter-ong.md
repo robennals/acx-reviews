@@ -1,7 +1,7 @@
 ---
 title: Orality and Literacy by Walter Ong
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Rain Oliver"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

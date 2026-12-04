@@ -1,7 +1,7 @@
 ---
 title: Ollantay
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "David Speiser"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

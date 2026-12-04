@@ -1,7 +1,7 @@
 ---
 title: 'Now It Can Be Told: The Story of the Manhattan Project by General Leslie M. Groves'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Sin-Pharion"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

@@ -1,7 +1,7 @@
 ---
 title: Mice, Mechanisms, And Dementia
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Myka Estes"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

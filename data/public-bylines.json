@@ -1,0 +1,522 @@
+{
+  "1587-a-year-of-no-significance": {
+    "name": "McClain",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "a-residence-of-twenty-one-years-in-the-sandwich-islands": {
+    "name": "Merrick Pierson Smela",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "addiction-by-design": {
+    "name": "Ketchup Duck",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "aesopian-language-in-russian-literature": {
+    "name": "Konstantin Asimonov",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "albion-in-twelve-books": {
+    "name": "Hal Johnson",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "alpha-school": {
+    "name": "Edward Nevraumont",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "an-education-for-our-time-by-josiah-bunting-iii": {
+    "name": "Matt Mandel",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "are-we-smart-enough-to-know-how-smart-animals-are": {
+    "name": "Jeff Russell",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "autobiography-of-yukichi-fukuzawa": {
+    "name": "Jason Rhys Parry",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "autumn-in-the-heavenly-kingdom-by-stephen-platt": {
+    "name": "NM",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "bishops-castle-a-roadside-attraction": {
+    "name": "Sean Carter",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "breakdown-in-pakistan-how-aid-is-eroding-institutions-for-collective-action": {
+    "name": "Joel Hafvenstein",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "catkin-by-antonia-barber": {
+    "name": "ctrlcreep",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "cities-and-the-wealth-of-nations": {
+    "name": "Étienne Fortier-Dubois",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "civilization-and-its-discontents-by-sigmund-freud": {
+    "name": "AWanderingMind",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "consciousness-and-the-brain": {
+    "name": "Demost",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "cultural-evolution": {
+    "name": "Joshua Ingle",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "dating-men-in-the-bay-area": {
+    "name": "Alex King",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "determined-a-science-of-life-without-free-will-by-robert-m-sapolsky": {
+    "name": "Slippin Fall",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "dictator-book-club-yoweri-musevenis-sowing-the-mustard-seed": {
+    "name": "David Cramer",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "disunited-nations-2020-vs-dawn-of-eurasia-2017": {
+    "name": "Misha Saul",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "dominion": {
+    "name": "Drew Housman",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "don-juan": {
+    "name": "Amedeo Rothson",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "dont-sleep-there-are-snakes": {
+    "name": "Julian",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "double-fold": {
+    "name": "Boštjan P",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "down-and-out-in-paris-and-london": {
+    "name": "Whimsi",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "exhaustion": {
+    "name": "Van Occupanther",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "from-paralysis-to-fatigue-a-history-of-psychosomatic-illness-in-the-modern-era-by-edward-shorter": {
+    "name": "APsychiatryBlogger",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "god-emperor-of-dune": {
+    "name": "Resident Contrarian",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "golem-xiv-by-stanisaw-lem": {
+    "name": "Mechanical Mantis",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "great-and-desperate-cures-the-rise-and-decline-of-psychosurgery-and-other-radical-treatments-for-mental-illness": {
+    "name": "John V.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "how-children-fail": {
+    "name": "HonoreDB",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "how-language-began": {
+    "name": "John V.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "how-the-war-was-won": {
+    "name": "Jack Thorlin",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "how-to-talk-about-books-you-havent-read-pierre-bayard": {
+    "name": "Cam Peters",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "humankind": {
+    "name": "Neil Roques",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "islamic-geometric-patterns": {
+    "name": "Canarius Agrippa",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "japan-at-war-an-oral-history-by-haruko-taya-cook-and-theodore-failor-cook": {
+    "name": "TH",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "jfk-assassination-conspiracy-theories": {
+    "name": "Max Nussenbaum",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "joan-of-arc": {
+    "name": "William Friedman",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "kora-in-hell": {
+    "name": "Lucas Paletta",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "lee-kuan-yews-memoirs": {
+    "name": "Shaked Koplewitz",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "lying-for-money": {
+    "name": "Kuiper",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "making-nature": {
+    "name": "Étienne Fortier-Dubois",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "mans-search-for-meaning": {
+    "name": "Konstantin Asimonov",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "martial-arts-review-muay-thai-and-brazilian-jiu-jitsu": {
+    "name": "Oliver Kump",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "memories-of-my-life-by-francis-galton": {
+    "name": "Adam Mastroianni",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "mice-mechanisms-and-dementia": {
+    "name": "Myka Estes",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "miniatur-wunderland-the-model-train-that-dreams-its-a-world": {
+    "name": "Laura González Salmerón",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "my-fathers-instant-mashed-potatoes": {
+    "name": "Chris Finkle",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "nine-lives": {
+    "name": "David Matolcsi",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "njals-saga": {
+    "name": "Scott Alexander",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "now-it-can-be-told-the-story-of-the-manhattan-project-by-general-leslie-m-groves": {
+    "name": "Sin-Pharion",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "ollantay": {
+    "name": "David Speiser",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "on-the-marble-cliffs": {
+    "name": "Daniel Böttger",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "on-the-natural-faculties": {
+    "name": "Ethan Ludwin-Peery",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "orality-and-literacy-by-walter-ong": {
+    "name": "Rain Oliver",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "order-without-law": {
+    "name": "Phil Hazelden",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "orgy-review-red-means-no": {
+    "name": "Eneasz Brodski",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "plagues-and-peoples": {
+    "name": "Joel Ferris",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "progress-and-poverty": {
+    "name": "Lars Doucet",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "project-xanadu": {
+    "name": "Ari Shtein",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "public-citizens": {
+    "name": "Max Nussenbaum",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "real-raw-news": {
+    "name": "Blake Neff",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "road-of-the-king-by-patrick-hoban": {
+    "name": "UnlimitedOranges",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "safe-enough": {
+    "name": "Seth Miller",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "school": {
+    "name": "Dylan Kane",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "science-fictions-by-stuart-ritchie": {
+    "name": "Michael Zhang",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "silver-age-marvel-comics": {
+    "name": "Edward Nevraumont",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "society-of-the-spectacle": {
+    "name": "Jack F.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "storm-of-steel": {
+    "name": "Adrian Merritt",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "surface-detail-by-iain-m-banks": {
+    "name": "Froolow",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "that-hideous-strength": {
+    "name": "FLWAB",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-accidental-superpower": {
+    "name": "Jon Boguth",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "the-acx-commentariat": {
+    "name": "Alex Bates",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "the-anti-politics-machine": {
+    "name": "Colin Aitken",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-ballad-of-the-white-horse": {
+    "name": "FLWAB",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-beginning-of-infinity-by-david-deutsch": {
+    "name": "Cam Peters",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-book-of-abraham": {
+    "name": "Marius Binner",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-castrato": {
+    "name": "Roger’s Bacon",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-collapse-of-complex-societies": {
+    "name": "Etirabys",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "the-complete-rhyming-dictionary-and-poets-craft-book": {
+    "name": "David",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-dawn-of-everything": {
+    "name": "Erik Hoel",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-design-of-everyday-things": {
+    "name": "NineDimensions",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-disciplinary-revolution-calvinism-and-the-rise-of-the-state-in-early-modern-europe": {
+    "name": "Noah Swank",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-educated-mind": {
+    "name": "Brandon Hendrickson",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-epic-of-gilgamesh": {
+    "name": "John Wendover",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-escape-artist": {
+    "name": "Max Nussenbaum",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-fall-of-robespierre-24-hours-in-revolutionary-paris-by-colin-jones": {
+    "name": "Duane McMullen",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-family-that-couldnt-sleep": {
+    "name": "Vat",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-future-of-fusion-energy": {
+    "name": "TheChaostician",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-ghost-in-my-brain": {
+    "name": "Rachel Calcott",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-history-and-adventures-of-an-atom-by-tobias-smollett": {
+    "name": "Hal Johnson",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-history-of-rationalism": {
+    "name": "Louis Morgan",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-internationalists": {
+    "name": "Belos",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-laws-of-trading": {
+    "name": "Dan Reardon",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-life-changing-magic-of-tidying-up": {
+    "name": "Amanda Luce",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-making-of-prince-of-persia-by-jordan-mechner": {
+    "name": "Aksel W. W. Eide",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-meme-machine": {
+    "name": "Arvid Häggqvist",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-merry-wives-of-windsor": {
+    "name": "John Ott",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-mind-of-a-bee": {
+    "name": "Peter Curry",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-outlier": {
+    "name": "Max Nussenbaum",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-pale-king": {
+    "name": "Arielle Friedman",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "the-pillow-book": {
+    "name": "Optimized Sphere",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-righteous-mind": {
+    "name": "Ben Wōden",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "the-rise-and-fall-of-the-third-reich": {
+    "name": "J.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-simulacra": {
+    "name": "Matthew Pagan",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-sovereign-child": {
+    "name": "Richard Meadows",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-synaptic-plasticity-and-memory-hypothesis": {
+    "name": "John V.",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "the-tale-of-genji": {
+    "name": "Jenni Juvonen",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "the-watergate-affair": {
+    "name": "Jake Scheiber",
+    "source": "https://www.astralcodexten.com/p/non-book-review-contest-2025-winners"
+  },
+  "the-weirdest-people-in-the-world": {
+    "name": "David Hugh-Jones",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "the-wizard-and-the-prophet": {
+    "name": "Maryana",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "this-is-going-to-hurt": {
+    "name": "self_made_human and Van Occupanther",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "thomas-urquharts-translation-of-rabelais": {
+    "name": "Alex Z.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "through-the-eye-of-a-needle": {
+    "name": "Tom Powell",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "trans-when-ideology-meets-reality-by-helen-joyce": {
+    "name": "Ashadyna",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "two-arms-and-a-head": {
+    "name": "Amanda Luce",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "unsettled-what-climate-science-tells-us-what-it-doesnt-and-why-it-matters-by-steven-e-koonin": {
+    "name": "D.A. Haller",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "unsettled-what-climate-science-tells-us-what-it-doesnt-and-why-it-matters-by-steven-koonin": {
+    "name": "Julius S.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "viral": {
+    "name": "Mike Saint-Antoine",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2022-winners"
+  },
+  "we-present-television": {
+    "name": "Chris Finkle",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "wheres-my-flying-car": {
+    "name": "Jonathan P",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "why-buddhism-is-true": {
+    "name": "Eve Bigaj",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "why-greatness-cannot-be-planned-by-joel-lehman-and-kenneth-stanley": {
+    "name": "Peter Curry",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2026-winners"
+  },
+  "why-machines-will-never-rule-the-world": {
+    "name": "Thomas Jefferson Snodgrass",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "why-nations-fail": {
+    "name": "Declan Trott",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  },
+  "world-empire-lost": {
+    "name": "Iain",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2024-winners"
+  },
+  "years-of-lyndon-johnson": {
+    "name": "Theodore Ehrenborg",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-winners"
+  },
+  "zuozhuan": {
+    "name": "T.",
+    "source": "https://www.astralcodexten.com/p/book-review-contest-2023-winners"
+  }
+}

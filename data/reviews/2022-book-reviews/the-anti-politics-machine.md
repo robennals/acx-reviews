@@ -1,7 +1,7 @@
 ---
 title: The Anti-Politics Machine
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Colin Aitken"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

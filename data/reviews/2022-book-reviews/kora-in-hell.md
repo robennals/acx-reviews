@@ -1,7 +1,7 @@
 ---
 title: Kora In Hell
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Lucas Paletta"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

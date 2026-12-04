@@ -1,7 +1,7 @@
 ---
 title: 'Japan at War: An Oral History by Haruko Taya Cook and Theodore Failor Cook'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "TH"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

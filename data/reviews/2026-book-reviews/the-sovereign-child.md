@@ -1,7 +1,7 @@
 ---
 title: The Sovereign Child
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Richard Meadows"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

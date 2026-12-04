@@ -13,6 +13,7 @@ import path from 'path';
 import matter from 'gray-matter';
 import { Review, Contest } from '../lib/types';
 import { createExcerpt } from '../lib/utils';
+import { findBylineMismatches, loadPublicBylines } from './lib/public-bylines';
 
 const REVIEWS_DIR = path.join(process.cwd(), 'data/reviews');
 const INDEX_PATH = path.join(process.cwd(), 'data/reviews-index.json');
@@ -154,18 +155,19 @@ function main() {
     process.exit(1);
   }
 
-  // Validate: review authors must stay anonymous. Contest entries are
-  // anonymous during voting and the site has never displayed real names
-  // for any contest year. A real name slips in when fetch-from-csv is
-  // run without --anonymous (this happened once for two 2026 entries),
-  // so fail loudly rather than let it reach the committed index.
-  const named = reviews.filter(r => r.reviewAuthor !== 'Anonymous');
-  if (named.length > 0) {
-    console.error(`\n❌ ${named.length} review(s) have a non-anonymous reviewAuthor:`);
-    for (const r of named.slice(0, 20)) {
-      console.error(`   ${r.contestId}/${r.slug}: ${r.reviewAuthor}`);
+  // Validate: a review shows a real name only if Scott has publicly
+  // credited it (data/public-bylines.json); every other review stays
+  // Anonymous. A private name slips in when fetch-from-csv is run without
+  // --anonymous (this happened once for two 2026 entries), and a re-fetch
+  // resets credited reviews to Anonymous, so fail loudly on either.
+  const mismatched = findBylineMismatches(reviews, loadPublicBylines());
+  if (mismatched.length > 0) {
+    console.error(`\n❌ ${mismatched.length} review(s) have a reviewAuthor that disagrees with data/public-bylines.json:`);
+    for (const r of mismatched.slice(0, 20)) {
+      console.error(`   ${r.contestId}/${r.slug}: ${r.reviewAuthor} (expected ${r.expected})`);
     }
-    console.error(`\nSet reviewAuthor to "Anonymous" in the markdown frontmatter (re-fetch with --anonymous).`);
+    console.error(`\nFor a leaked name, set reviewAuthor to "Anonymous" (re-fetch with --anonymous).`);
+    console.error(`For a reset byline, run: pnpm exec tsx scripts/apply-bylines.ts`);
     process.exit(1);
   }
 

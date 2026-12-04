@@ -1,7 +1,7 @@
 ---
 title: The Castrato
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Roger’s Bacon"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

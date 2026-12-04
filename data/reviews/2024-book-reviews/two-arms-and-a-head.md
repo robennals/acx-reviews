@@ -1,7 +1,7 @@
 ---
 title: Two Arms And A Head
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Amanda Luce"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

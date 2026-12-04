@@ -1,7 +1,7 @@
 ---
 title: Storm of Steel
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Adrian Merritt"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

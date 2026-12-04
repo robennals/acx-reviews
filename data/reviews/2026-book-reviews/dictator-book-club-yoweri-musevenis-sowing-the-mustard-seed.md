@@ -1,7 +1,7 @@
 ---
 title: 'Dictator Book Club: Yoweri Museveni’s Sowing The Mustard Seed'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "David Cramer"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

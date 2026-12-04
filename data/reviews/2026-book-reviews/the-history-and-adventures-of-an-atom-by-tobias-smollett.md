@@ -1,7 +1,7 @@
 ---
 title: The History and Adventures of an Atom by Tobias Smollett
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Hal Johnson"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

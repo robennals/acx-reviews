@@ -1,7 +1,7 @@
 ---
 title: Unsettled. What Climate Science Tells Us, What It Doesn’t, And Why It Matters by Steven E. Koonin
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "D.A. Haller"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

@@ -1,7 +1,7 @@
 ---
 title: This is Going to Hurt
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "self_made_human and Van Occupanther"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

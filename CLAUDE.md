@@ -133,6 +133,22 @@ See `.env.example` for the full list of required env vars.
 2. Include frontmatter: title, author, reviewAuthor, contestId, year, publishedDate, source
 3. Run `pnpm generate-index`
 
+## Reviewer Bylines
+
+Reviews are `reviewAuthor: Anonymous` unless Scott has publicly credited
+the reviewer — the contest winners post names winners, finalists, and
+honorable mentions. Those credits live in `data/public-bylines.json`
+(slug → `{ name, source }`, where `source` is the crediting post), and
+`pnpm generate-index` fails if any review's `reviewAuthor` disagrees
+with it. That catches both a private name leaking in from
+`fetch-from-csv` without `--anonymous`, and a re-fetch resetting a
+credited review to Anonymous.
+
+When a new winners post comes out, add its credits to
+`data/public-bylines.json` (use the name exactly as Scott wrote it; skip
+anyone he lists as preferring to stay anonymous), then run
+`pnpm exec tsx scripts/apply-bylines.ts` and `pnpm generate-index`.
+
 ## Tagging Reviews
 
 Tags drive the home-page filter and are required: `pnpm generate-index`

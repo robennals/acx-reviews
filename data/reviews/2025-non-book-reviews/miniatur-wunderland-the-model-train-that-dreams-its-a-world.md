@@ -1,7 +1,7 @@
 ---
 title: 'Miniatur Wunderland: The Model Train that Dreams It''s a World'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Laura González Salmerón"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

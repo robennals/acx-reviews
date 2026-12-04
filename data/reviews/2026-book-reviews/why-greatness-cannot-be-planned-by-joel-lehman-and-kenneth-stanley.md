@@ -1,7 +1,7 @@
 ---
 title: Why Greatness Cannot Be Planned, by Joel Lehman and Kenneth Stanley
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Peter Curry"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

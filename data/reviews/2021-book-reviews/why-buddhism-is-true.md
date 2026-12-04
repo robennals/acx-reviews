@@ -1,7 +1,7 @@
 ---
 title: Why Buddhism Is True
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Eve Bigaj"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

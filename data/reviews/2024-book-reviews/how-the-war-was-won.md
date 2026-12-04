@@ -1,7 +1,7 @@
 ---
 title: How The War Was Won
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Jack Thorlin"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

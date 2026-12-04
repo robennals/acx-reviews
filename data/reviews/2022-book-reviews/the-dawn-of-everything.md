@@ -1,7 +1,7 @@
 ---
 title: The Dawn Of Everything
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Erik Hoel"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

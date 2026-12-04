@@ -1,7 +1,7 @@
 ---
 title: Years Of Lyndon Johnson
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Theodore Ehrenborg"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021
