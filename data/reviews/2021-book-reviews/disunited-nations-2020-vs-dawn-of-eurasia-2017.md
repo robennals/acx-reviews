@@ -1,7 +1,7 @@
 ---
 title: Disunited Nations (2020) vs Dawn of Eurasia (2017)
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Misha Saul"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

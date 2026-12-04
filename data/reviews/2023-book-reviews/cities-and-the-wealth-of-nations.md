@@ -1,7 +1,7 @@
 ---
 title: Cities And The Wealth Of Nations
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Étienne Fortier-Dubois"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

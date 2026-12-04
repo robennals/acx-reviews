@@ -1,7 +1,7 @@
 ---
 title: We Present Television
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Chris Finkle"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

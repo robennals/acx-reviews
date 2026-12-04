@@ -1,7 +1,7 @@
 ---
 title: Surface Detail by Iain M. Banks
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Froolow"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

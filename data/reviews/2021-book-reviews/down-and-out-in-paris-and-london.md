@@ -1,7 +1,7 @@
 ---
 title: Down And Out In Paris And London
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Whimsi"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

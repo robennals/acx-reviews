@@ -1,7 +1,7 @@
 ---
 title: 'Trans: When Ideology Meets Reality by Helen Joyce'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Ashadyna"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

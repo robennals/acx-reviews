@@ -1,7 +1,7 @@
 ---
 title: 'Albion: In Twelve Books'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Hal Johnson"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

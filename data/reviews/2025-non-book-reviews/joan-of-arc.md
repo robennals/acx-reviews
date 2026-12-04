@@ -1,7 +1,7 @@
 ---
 title: Joan of Arc
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "William Friedman"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

@@ -1,7 +1,7 @@
 ---
 title: The Educated Mind
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Brandon Hendrickson"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: The Rise And Fall Of The Third Reich
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "J."
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

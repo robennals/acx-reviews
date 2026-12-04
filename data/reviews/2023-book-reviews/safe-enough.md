@@ -1,7 +1,7 @@
 ---
 title: Safe Enough
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Seth Miller"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

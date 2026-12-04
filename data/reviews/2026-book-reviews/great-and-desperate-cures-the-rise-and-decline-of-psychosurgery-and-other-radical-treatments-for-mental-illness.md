@@ -1,7 +1,7 @@
 ---
 title: 'Great and Desperate Cures: The Rise and Decline of Psychosurgery and Other Radical Treatments for Mental Illness'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "John V."
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

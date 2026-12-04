@@ -1,7 +1,7 @@
 ---
 title: The Simulacra
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Matthew Pagan"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

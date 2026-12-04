@@ -1,7 +1,7 @@
 ---
 title: An Education for Our Time by Josiah Bunting III
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Matt Mandel"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

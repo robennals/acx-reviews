@@ -1,7 +1,7 @@
 ---
 title: Science Fictions by Stuart Ritchie
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Michael Zhang"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

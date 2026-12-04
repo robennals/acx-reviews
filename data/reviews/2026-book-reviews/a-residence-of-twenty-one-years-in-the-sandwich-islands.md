@@ -1,7 +1,7 @@
 ---
 title: A Residence of Twenty-One Years in the Sandwich Islands
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Merrick Pierson Smela"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

@@ -1,7 +1,7 @@
 ---
 title: The Outlier
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Max Nussenbaum"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

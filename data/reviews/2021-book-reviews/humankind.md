@@ -1,7 +1,7 @@
 ---
 title: Humankind
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Neil Roques"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

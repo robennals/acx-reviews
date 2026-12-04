@@ -1,7 +1,7 @@
 ---
 title: The Accidental Superpower
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Jon Boguth"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

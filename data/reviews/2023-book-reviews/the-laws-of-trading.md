@@ -1,7 +1,7 @@
 ---
 title: The Laws Of Trading
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Dan Reardon"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: The Weirdest People in the World
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "David Hugh-Jones"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: Public Citizens
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Max Nussenbaum"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

@@ -1,7 +1,7 @@
 ---
 title: On The Marble Cliffs
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Daniel Böttger"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

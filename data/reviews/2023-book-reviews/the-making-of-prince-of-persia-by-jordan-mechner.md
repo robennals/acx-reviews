@@ -1,7 +1,7 @@
 ---
 title: The Making of Prince of Persia by Jordan Mechner
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Aksel W. W. Eide"
 contestId: 2023-book-reviews
 contestName: 2023 Book Reviews
 year: 2023

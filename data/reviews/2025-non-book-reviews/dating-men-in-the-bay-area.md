@@ -1,7 +1,7 @@
 ---
 title: Dating Men In The Bay Area
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Alex King"
 contestId: 2025-non-book-reviews
 contestName: 2025 Non Book Reviews
 year: 2025

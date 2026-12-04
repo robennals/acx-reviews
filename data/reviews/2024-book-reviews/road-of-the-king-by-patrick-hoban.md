@@ -1,7 +1,7 @@
 ---
 title: Road of The King by Patrick Hoban
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "UnlimitedOranges"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

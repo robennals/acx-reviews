@@ -1,7 +1,7 @@
 ---
 title: Silver Age Marvel Comics
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Edward Nevraumont"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

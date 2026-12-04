@@ -1,7 +1,7 @@
 ---
 title: 'The Disciplinary Revolution: Calvinism and the Rise of the State in Early Modern Europe'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Noah Swank"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

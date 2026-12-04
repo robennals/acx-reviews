@@ -1,7 +1,7 @@
 ---
 title: God-Emperor Of Dune
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Resident Contrarian"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

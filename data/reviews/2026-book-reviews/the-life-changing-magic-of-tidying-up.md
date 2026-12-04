@@ -1,7 +1,7 @@
 ---
 title: The Life-Changing Magic of Tidying Up
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Amanda Luce"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

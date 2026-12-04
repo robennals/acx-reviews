@@ -1,7 +1,7 @@
 ---
 title: Thomas Urquhart's Translation of Rabelais
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Alex Z."
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

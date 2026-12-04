@@ -1,7 +1,7 @@
 ---
 title: 'The Fall of Robespierre: 24 Hours in Revolutionary Paris by Colin Jones'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Duane McMullen"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

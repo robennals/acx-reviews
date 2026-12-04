@@ -1,7 +1,7 @@
 ---
 title: The Merry Wives of Windsor
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "John Ott"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

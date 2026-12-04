@@ -1,7 +1,7 @@
 ---
 title: Real Raw News
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Blake Neff"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

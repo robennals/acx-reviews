@@ -1,7 +1,7 @@
 ---
 title: The Meme Machine
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Arvid Häggqvist"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

@@ -1,7 +1,7 @@
 ---
 title: The Ballad of the White Horse
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "FLWAB"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

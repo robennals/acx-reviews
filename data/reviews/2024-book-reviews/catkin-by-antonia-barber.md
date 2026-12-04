@@ -1,7 +1,7 @@
 ---
 title: Catkin by Antonia Barber
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "ctrlcreep"
 contestId: 2024-book-reviews
 contestName: 2024 Book Reviews
 year: 2024

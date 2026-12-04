@@ -1,7 +1,7 @@
 ---
 title: 1587, A Year Of No Significance
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "McClain"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

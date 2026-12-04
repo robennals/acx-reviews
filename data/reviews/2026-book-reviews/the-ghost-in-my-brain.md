@@ -1,7 +1,7 @@
 ---
 title: The Ghost In My Brain
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Rachel Calcott"
 contestId: 2026-book-reviews
 contestName: 2026 Book Reviews
 year: 2026

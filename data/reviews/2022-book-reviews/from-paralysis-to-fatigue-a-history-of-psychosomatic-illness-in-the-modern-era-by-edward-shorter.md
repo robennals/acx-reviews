@@ -1,7 +1,7 @@
 ---
 title: 'From Paralysis to Fatigue: A History of Psychosomatic Illness in the Modern Era by Edward Shorter'
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "APsychiatryBlogger"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

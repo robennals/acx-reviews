@@ -1,7 +1,7 @@
 ---
 title: Addiction By Design
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Ketchup Duck"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021

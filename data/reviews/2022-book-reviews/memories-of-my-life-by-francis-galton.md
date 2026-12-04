@@ -1,7 +1,7 @@
 ---
 title: Memories of My Life by Francis Galton
 author: Unknown
-reviewAuthor: Anonymous
+reviewAuthor: "Adam Mastroianni"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022
