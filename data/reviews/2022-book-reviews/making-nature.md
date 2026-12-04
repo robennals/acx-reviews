@@ -1,7 +1,7 @@
 ---
 title: Making Nature
 author: Unknown
-reviewAuthor: "Étienne F.D."
+reviewAuthor: "Étienne Fortier-Dubois"
 contestId: 2022-book-reviews
 contestName: 2022 Book Reviews
 year: 2022

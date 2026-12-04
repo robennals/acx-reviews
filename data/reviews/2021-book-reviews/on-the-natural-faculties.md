@@ -1,7 +1,7 @@
 ---
 title: On The Natural Faculties
 author: Unknown
-reviewAuthor: "ELP"
+reviewAuthor: "Ethan Ludwin-Peery"
 contestId: 2021-book-reviews
 contestName: 2021 Book Reviews
 year: 2021
