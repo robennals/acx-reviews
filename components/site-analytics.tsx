@@ -3,7 +3,7 @@ import { useState } from 'react';
 import { usePathname } from 'next/navigation';
 import Script from 'next/script';
 
-/** Applicant document URLs must not enter analytics through page_location. */
+/** Applicant document URLs must not enter analytics (GA's page_location or our own). */
 export function SiteAnalytics() {
   const pathname = usePathname();
   const isPreview = pathname === '/preview' || pathname.startsWith('/preview/');
@@ -14,6 +14,8 @@ export function SiteAnalytics() {
   const [startedOnPreview] = useState(isPreview);
   if (startedOnPreview || isPreview) return null;
   return <>
+    {/* Cookieless analytics (github.com/robennals/analytics): no cookies, no ids kept across visits. */}
+    <Script src="https://a.ennals.org/a.js" data-site="acxreviews" strategy="afterInteractive" />
     <Script src="https://www.googletagmanager.com/gtag/js?id=G-MW01Z50CB3" strategy="afterInteractive" />
     <Script id="google-analytics" strategy="afterInteractive">{`
       window.dataLayer = window.dataLayer || [];
